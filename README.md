@@ -1711,6 +1711,14 @@
         <td></td>
         <td><a href="https://open-gpt.app/" target="_blank">🔗</a></td>
     </tr> 
+    <tr>
+        <td>13</td>
+        <td><img src="https://www.artimagehub.com/favicon.ico" alt="favicon" style="height: 20px !important;width: 20px !important;"></td>
+        <td><a href="https://www.artimagehub.com/old-photo-restoration" target="_blank">ArtImageHub</a></td>
+        <td>AI 老照片修复工具，一键修复划痕、褪色、损坏照片，支持上色，免费试用</td>
+        <td></td>
+        <td><a href="https://www.artimagehub.com/old-photo-restoration" target="_blank">🔗</a></td>
+    </tr> 
 </table>
 
 
